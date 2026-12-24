@@ -3,7 +3,7 @@
 Homebrew Cask tap for [Trellis](https://trellisatelier.com/) (`Trellisatelier/trellis`).
 
 > **Important — Ad-hoc signed build (not Apple notarized):**
-> Trellis `0.2.0` is currently **ad-hoc signed** and is **not** signed with an Apple Developer ID certificate or notarized by Apple.
+> Trellis `0.2.1` is currently **ad-hoc signed** and is **not** signed with an Apple Developer ID certificate or notarized by Apple.
 >
 > - **macOS Gatekeeper will block the first launch** of `Trellis.app`.
 > - Manual approval in **System Settings → Privacy & Security** may not be offered on every macOS version (some versions may report the app as damaged).
