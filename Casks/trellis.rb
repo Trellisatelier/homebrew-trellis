@@ -1,6 +1,6 @@
 cask "trellis" do
-  version "0.2.3"
-  sha256 "9309724854834040d927f0b1a604102633591c5c63ed8438143fccac0aef7f54"
+  version "0.2.4"
+  sha256 "02cd98d8de2af09852efcf03d8ec2104a885c5f109ed7d08979084f07cf7077b"
 
   url "https://github.com/Trellisatelier/trellis/releases/download/v#{version}/Trellis-#{version}-arm64.dmg"
   name "Trellis"
