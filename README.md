@@ -33,8 +33,12 @@ brew uninstall --cask trellisatelier/trellis/trellis
 
 Uninstalling removes `Trellis.app` and leaves your application settings and project folders untouched.
 
-## Prerequisites for Running Agent Steps
+## Start a project
 
-Trellis connects to the agent CLIs and tools you use on your Mac (see the [Trellis README](https://github.com/Trellisatelier/trellis#get-started)):
-- Claude Code and/or Codex (signed in)
-- Optional: `brew install tectonic` (LaTeX PDF steps), `brew install uv` (Python experiment steps), Antigravity CLI (Gemini)
+In **Settings → Agents and models**, connect models from two different companies so one can check the other’s work. Signed-in Claude Code and Codex are one option. See [agents and services](https://github.com/Trellisatelier/trellis#agents-and-services) for other connections.
+
+Install Tectonic for LaTeX PDFs with `brew install tectonic`, uv for Python analyses with `brew install uv`, or Antigravity CLI for Gemini as needed.
+
+## Connect another device
+
+The cask installs the Mac app with browser pairing and support for the separate iPhone and iPad test app. Use **Settings → Devices → Add a device** on the Mac. The [device guide](https://github.com/Trellisatelier/trellis/blob/main/docs/devices.md) covers local networks, Tailscale, and access controls.
