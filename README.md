@@ -2,14 +2,7 @@
 
 Homebrew Cask tap for [Trellis](https://trellisatelier.com/) (`Trellisatelier/trellis`).
 
-> **Important — Ad-hoc signed build (not Apple notarized):**
-> Trellis `0.2.1` is currently **ad-hoc signed** and is **not** signed with an Apple Developer ID certificate or notarized by Apple.
->
-> - **macOS Gatekeeper will block the first launch** of `Trellis.app`.
-> - Manual approval in **System Settings → Privacy & Security** may not be offered on every macOS version (some versions may report the app as damaged).
-> - Decide whether you trust this release, or [build Trellis from source](https://github.com/Trellisatelier/trellis#get-started) as an alternative.
-> - This tap does **not** disable or bypass Gatekeeper, SIP, or macOS quarantine, and includes no automated workarounds.
-> - Because the build is ad-hoc signed, macOS permissions (such as Microphone access for local speech input) may need to be re-approved after future updates until Developer ID signing and notarization are added.
+[Trellis 0.2.3](https://github.com/Trellisatelier/trellis/releases/tag/v0.2.3) is signed with an Apple Developer ID and notarized by Apple.
 
 ## Install
 
@@ -19,17 +12,22 @@ Requires macOS 14 (Sonoma) or newer on Apple Silicon (`arm64`).
 brew install --cask trellisatelier/trellis/trellis
 ```
 
-Or tap first:
+You can also add the tap first.
 
 ```sh
 brew tap trellisatelier/trellis
 brew install --cask trellis
 ```
 
-## Upgrade & Uninstall
+## Upgrade
 
 ```sh
 brew upgrade --cask trellisatelier/trellis/trellis
+```
+
+## Uninstall
+
+```sh
 brew uninstall --cask trellisatelier/trellis/trellis
 ```
 

@@ -1,6 +1,6 @@
 cask "trellis" do
-  version "0.2.1"
-  sha256 "e12abd57ee91ff139cf5a3553feda49f375f91b6a3e87605e0f5379f3e20499c"
+  version "0.2.3"
+  sha256 "9309724854834040d927f0b1a604102633591c5c63ed8438143fccac0aef7f54"
 
   url "https://github.com/Trellisatelier/trellis/releases/download/v#{version}/Trellis-#{version}-arm64.dmg"
   name "Trellis"
@@ -16,18 +16,4 @@ cask "trellis" do
   depends_on macos: :sonoma
 
   app "Trellis.app"
-
-  caveats <<~EOS
-    Trellis #{version} is ad-hoc signed and is NOT signed with an Apple
-    Developer ID certificate or notarized by Apple.
-
-    macOS Gatekeeper will block the first launch of Trellis.app. Manual
-    approval in System Settings -> Privacy & Security may not be offered on
-    every macOS version (some versions may report the app as damaged).
-    Decide whether you trust this release, or build Trellis from source
-    instead:
-      https://github.com/Trellisatelier/trellis
-
-    This cask does not disable or bypass Gatekeeper, SIP, or macOS quarantine.
-  EOS
 end
