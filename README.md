@@ -2,7 +2,7 @@
 
 Homebrew Cask tap for [Trellis](https://trellisatelier.com/) (`Trellisatelier/trellis`).
 
-[Trellis 0.2.4](https://github.com/Trellisatelier/trellis/releases/tag/v0.2.4) is signed with an Apple Developer ID and notarized by Apple.
+[Trellis 0.2.5](https://github.com/Trellisatelier/trellis/releases/tag/v0.2.5) is signed with an Apple Developer ID and notarized by Apple.
 
 ## Install
 
