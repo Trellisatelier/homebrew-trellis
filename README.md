@@ -2,7 +2,7 @@
 
 Homebrew Cask tap for [Trellis](https://trellisatelier.com/) (`Trellisatelier/trellis`).
 
-[Trellis 0.2.6](https://github.com/Trellisatelier/trellis/releases/tag/v0.2.6) is signed with an Apple Developer ID and notarized by Apple.
+[Trellis 0.2.7](https://github.com/Trellisatelier/trellis/releases/tag/v0.2.7) is signed with an Apple Developer ID and notarized by Apple.
 
 ## Install
 
@@ -41,4 +41,4 @@ Install Tectonic for LaTeX PDFs with `brew install tectonic`, uv for Python anal
 
 ## Connect another device
 
-The cask installs the Mac app with browser pairing and support for the separate iPhone and iPad test app. Use **Settings → Devices → Add a device** on the Mac. The [device guide](https://github.com/Trellisatelier/trellis/blob/main/docs/devices.md) covers local networks, Tailscale, and access controls.
+The cask installs the Mac app with browser pairing and support for Trellis Companion 0.1.0 build 4 for iPhone and iPad (internal TestFlight). Use **Settings → Devices → Add a device** on the Mac. The [device guide](https://github.com/Trellisatelier/trellis/blob/main/docs/devices.md) covers local networks, Tailscale, and access controls.
