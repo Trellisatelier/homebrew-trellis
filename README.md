@@ -2,7 +2,7 @@
 
 Homebrew Cask tap for [Trellis](https://trellisatelier.com/) (`Trellisatelier/trellis`).
 
-[Trellis 0.2.7](https://github.com/Trellisatelier/trellis/releases/tag/v0.2.7) is signed with an Apple Developer ID and notarized by Apple.
+[Trellis 0.3.0](https://github.com/Trellisatelier/trellis/releases/tag/v0.3.0) is signed with an Apple Developer ID and notarized by Apple.
 
 ## Install
 
@@ -35,10 +35,10 @@ Uninstalling removes `Trellis.app` and leaves your application settings and proj
 
 ## Start a project
 
-In **Settings → Agents and models**, connect models from two different companies so one can check the other’s work. Signed-in Claude Code and Codex are one option. See [agents and services](https://github.com/Trellisatelier/trellis#agents-and-services) for other connections.
+In **Settings → Agents and models**, connect Claude Code or Codex to start a Quick draft. For a multi-step workflow or independent review, connect models from two different companies. See [agents and services](https://github.com/Trellisatelier/trellis#agents-and-services) for other connections.
 
 Install Tectonic for LaTeX PDFs with `brew install tectonic`, uv for Python analyses with `brew install uv`, or Antigravity CLI for Gemini as needed.
 
 ## Connect another device
 
-The cask installs the Mac app with browser pairing and support for Trellis Companion 0.1.0 build 4 for iPhone and iPad (internal TestFlight). Use **Settings → Devices → Add a device** on the Mac. The [device guide](https://github.com/Trellisatelier/trellis/blob/main/docs/devices.md) covers local networks, Tailscale, and access controls.
+The cask installs the Mac app with browser pairing and support for [Trellis Companion for iPhone and iPad](https://apps.apple.com/app/id6852337401). Use **Settings → Devices → Add a device** on the Mac. The [device guide](https://github.com/Trellisatelier/trellis/blob/main/docs/devices.md) covers local networks, Tailscale, and access controls.
